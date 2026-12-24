@@ -37,7 +37,7 @@
   "devDependencies": {
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "mutative": "^2.0.2",
     "jest": "^30.5.2",
     "rimraf": "^6.1.4",
